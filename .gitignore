@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+*.pyo
+
+venv/
+.venv/
+
+.env
+
+# Logs
+logs/
+
+known_faces/
+alerts/
+
+.vscode/
+.idea/
+
+models/yolov8n.pt
+
+*.tmp

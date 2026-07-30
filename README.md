@@ -11,7 +11,9 @@ This project was developed as part of a four-member academic team.
 
 ## Team Members
 @deva-nanda-m
-
+@abhi404
+@juvanitab50705
+@krishnananda21
 ## 📁 Project Structure
 
 ```
